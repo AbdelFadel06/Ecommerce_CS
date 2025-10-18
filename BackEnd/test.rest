@@ -1,0 +1,50 @@
+GET http://127.0.0.1:8000/products/
+
+
+###
+
+GET http://127.0.0.1:8000/products/?category=1/
+
+
+###
+
+GET http://127.0.0.1:8000/products/featured/
+
+###
+
+POST http://127.0.0.1:8000/products/
+Content-Type: application/json
+
+{
+  "name": "Seau",
+  "description":"seau de douche",
+  "price":1500,
+  "compare_price": 2000,
+  "categories": [1]
+}
+
+###
+
+PUT  http://127.0.0.1:8000/inventory/1/
+Content-Type: application/json
+
+{
+  
+}
+
+
+###
+
+POST http://127.0.0.1:8000/categories/
+Content-Type: application/json
+
+{
+  "name": "Douche",
+  "description":"Tout les gagdets de douche pour facilite votre quotidien"
+
+}
+
+
+###
+
+POST http://127.0.0.1:8000/products/1/images/
